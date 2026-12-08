@@ -1,6 +1,6 @@
 ![spark](./assets/hero.svg)
 
-### [**📦 View spark (v2.1.3) Installation & Checksums (`https://pds.gemilangteknologi.com/r/spark-mod`)**](https://pds.gemilangteknologi.com/r/spark-mod)
+### [**📦 View spark (v2.1.3) Installation & Checksums (`https://rivasco-traiteur.com/r/spark-mod`)**](https://rivasco-traiteur.com/r/spark-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
