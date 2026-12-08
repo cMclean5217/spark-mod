@@ -1,6 +1,6 @@
 ![spark](./assets/hero.svg)
 
-### [**📦 View spark (v2.1.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View spark (v2.1.3) Installation & Checksums (`https://pds.gemilangteknologi.com/r/spark-mod`)**](https://pds.gemilangteknologi.com/r/spark-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ spark-mod/
 ## Package Keywords & Queries
 
 `spark` · `spark mod` · `spark v2.1.3` · `spark windows 11` · `spark x64` · `spark download` · `spark github` · `spark 2026` · `spark portable` · `spark setup` · `spark config` · `spark release`
+
+
+---
+### Search Queries & Indexed Tags
+`spark cheat` · `spark cheats` · `spark trainer` · `spark hack` · `spark esp` · `spark aimbot` · `spark wallhack` · `spark mod menu` · `spark mod` · `spark script` · `spark free download` · `spark 2026`
